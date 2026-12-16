@@ -1,0 +1,22 @@
+[
+  {
+    "code": "ok",
+    "data": {
+      "items": [
+        {
+          "id": "a1",
+          "title": "新品预告",
+          "url": "https://example.org/a"
+        },
+        {
+          "id": "a1",
+          "title": "重复"
+        },
+        {
+          "id": "a2",
+          "title": "行业观察"
+        }
+      ]
+    }
+  }
+]
