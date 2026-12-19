@@ -41,3 +41,9 @@ python3 report.py private/page1.json private/page2.json --out result.csv
 [OneFeedAPI Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export) · [wechat_mp.accounts.articles.list](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export)
 
 脚本不发起请求。获取新数据可能按页计费，请先核对[价格](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export)。
+
+**[公众号历史文章目录导出](https://onefeedapi.com/zh/guides/wechat-official-account-articles/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=field_note)**
+
+先用 CSV 检查日期范围与重复链接，再把 Markdown 目录交给编辑。两种文件都只提供索引，不包含文章正文。
+
+Use CSV for date checks and Markdown as a reading list. Both point to the originals.
