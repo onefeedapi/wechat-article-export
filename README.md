@@ -1,4 +1,13 @@
-# 公众号历史文章目录导出 · WeChat article index to CSV and Markdown
+# 微信公众号历史文章目录批量导出 CSV 和 Markdown · Export a WeChat Official Account article index to CSV and Markdown
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=readme_en)
+
+| 中文接口文档 | API reference |
+|---|---|
+| [微信公众号账号搜索](https://onefeedapi.com/zh/apis/wechat_mp/accounts/search/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=reference_zh) | [WeChat Official Account name search](https://onefeedapi.com/apis/wechat_mp/accounts/search/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=reference_en) |
+| [微信公众号文章列表](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=reference_zh) | [WeChat Official Account articles](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export&utm_content=reference_en) |
 
 按公众号 ID 翻页，导出标题、链接和时间，不含正文。按名称搜索时请留意搜号按条收费，示例单次上限可能拒绝搜号。
 
@@ -14,8 +23,6 @@ python3 export.py --dry-run --id ACCOUNT_ID --max-price 0.02 --max-budget 0.10 -
 **Live mode · 真实模式** — Install `python3 -m pip install onefeedapi`, set `ONEFEED_API_KEY` in your environment, replace example values and change `--dry-run` to `--live`. Use a new output directory for each run. The estimate is a ceiling, not a quote. The server can reject low caps. Empty results and some errors may incur charges.
 
 默认不联网。单次上限与本次运行的总预算均以美元计。剩余额度不足单次上限时提前停止。超时或回执异常不自动重试，重跑前请先核对账单。旧版 report.py 命令独立于新版预算控制。
-
-[Console · 控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export) · [Pricing · 定价](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-article-export)
 
 ## WeChat article index to CSV
 
