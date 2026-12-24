@@ -24,6 +24,35 @@ python3 export.py --dry-run --id ACCOUNT_ID --max-price 0.02 --max-budget 0.10 -
 
 默认不联网。单次上限与本次运行的总预算均以美元计。剩余额度不足单次上限时提前停止。超时或回执异常不自动重试，重跑前请先核对账单。旧版 report.py 命令独立于新版预算控制。
 
+<!-- task-install -->
+
+## 导出后检查缺页 · Audit the archive before sharing it
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/wechat-article-archive)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-article-archive
+```
+
+仅用本地记录。三行链接依次为 A、A、B，只有 A 有正文。分别列出唯一文章数、可导出全文数和缺失清单，不自动补抓。
+
+Given links A, A and B with text only for A, keep two unique index entries and one complete article. Mark B as missing. Do not fetch it automatically.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[微信公众号原文核查 · wechat-claim-check](https://github.com/onefeedapi/skills/tree/main/wechat-claim-check)
+
+`npx skills add onefeedapi/skills --skill wechat-claim-check`
+
+[公众号修订与转载核对 · wechat-reissue](https://github.com/onefeedapi/creator-desk/tree/main/wechat-reissue)
+
+`npx skills add onefeedapi/creator-desk --skill wechat-reissue`
+
+</details>
+
+<!-- /task-install -->
+
 ## WeChat article index to CSV
 
 公众号文章目录导出。输入一个或多个已保存的文章列表响应，按文章编号或链接去重，同一篇保留第一次出现的记录。仅导出标题、时间和链接，不下载正文。 Export a deduplicated article index from saved public account pages.
